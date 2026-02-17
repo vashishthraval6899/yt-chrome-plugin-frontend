@@ -1,39 +1,41 @@
-# 🎯 YouTube Sentiment AI – Chrome Extension (Frontend)
+### 2. YouTube Sentiment AI (Frontend)
+**Focus:** User Experience, Chrome Extension Architecture.
 
-A lightweight **Chrome Extension frontend** that enables **real-time sentiment analysis of YouTube comments**, designed to plug into an AI/ML backend for intelligent opinion mining.
 
-This project focuses on **clean UI, Chrome Extension architecture, and seamless AI integration**, making it ideal for showcasing **Applied AI + Product Thinking** to recruiters.
+# 🍿 YouTube Sentiment AI - Chrome Extension
 
----
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
+![Chrome](https://img.shields.io/badge/Chrome-Extension_Manifest_V3-green)
+![Chart.js](https://img.shields.io/badge/Visualization-Chart.js-orange)
 
-## 🔍 What This Project Does
+> **A browser-based tool for Brand Managers to instantly audit Influencer audiences.**
 
-- 📌 Injects a Chrome popup into YouTube
-- 💬 Captures user/context input for comment analysis
-- 🧠 Acts as a frontend layer for **AI-powered sentiment analysis**
-- ⚡ Designed for fast inference and smooth UX
-- 🧩 Easily extensible with ML/NLP backend APIs
+## 📖 Overview
+This extension injects a comprehensive analytics dashboard directly into the YouTube interface. It fetches the top 500 comments of any active video and sends them to our **Flask Backend** for real-time analysis.
 
----
+## ⚡ Features
+- **Instant Vibe Check:** Overall Sentiment Score (0-10).
+- **Controversy Detection:** Flags creators with polarizing audiences.
+- **Impact Analysis:** Calculates Average Comment Length to measure "True Fan Engagement" vs. Bot activity.
+- **Visualizations:**
+  - 📈 Sentiment Trend (Time-series)
+  - ☁️ Word Cloud (Most frequent topics)
+  - 🥧 Sentiment Distribution
 
-## 🧠 Why This Matters
+## 🔧 Installation
 
-YouTube comments contain **millions of raw opinions** — messy, unstructured, emotional.  
-This extension transforms that chaos into **actionable sentiment insights**, useful for:
+1. Clone this repository.
+2. Open Chrome and go to `chrome://extensions/`.
+3. Enable **Developer Mode** (top right).
+4. Click **Load Unpacked**.
+5. Select the folder of this repository.
+6. Open any YouTube video and click the extension icon!
 
-- 📊 Content creators (audience feedback)
-- 🧪 Product teams (feature perception)
-- 📈 Marketing & brand sentiment tracking
-- 🧠 NLP & AI research demos
+## 📸 Screenshots
+<img width="464" height="638" alt="Screenshot 2026-02-17 193754" src="https://github.com/user-attachments/assets/855116ff-3106-4a36-a764-b2c6fb7678e6" />
+<img width="464" height="638" alt="Screenshot 2026-02-17 193803" src="https://github.com/user-attachments/assets/6275c68a-a448-40f6-9157-43ac3e2cee99" />
+<img width="464" height="638" alt="Screenshot 2026-02-17 193812" src="https://github.com/user-attachments/assets/99c0ee51-0b7c-49ab-889f-e984e5f963d3" />
+<img width="464" height="638" alt="Screenshot 2026-02-17 193842" src="https://github.com/user-attachments/assets/823a8fc8-878e-4410-ae41-c26354364872" />
 
----
 
-## 🛠 Tech Stack (Frontend)
-
-- **JavaScript (Vanilla JS)**
-- **HTML5**
-- **Chrome Extensions API**
-- **Manifest V3**
-
-> Backend ML/NLP models can be integrated using REST APIs (e.g., FastAPI / Flask).
 
